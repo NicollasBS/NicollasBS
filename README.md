@@ -38,8 +38,9 @@ I am a Backend Developer passionate about building highly scalable and secure ap
 | Project | Description |
 |---|---|
 | **Plansul Integrated Management System** | Distributed management system featuring a Kanban-style task management tool for personal organization. Handled full development, cloud infrastructure configuration, and deployment. |
+| **5th Military Region Command Protocol System** | Developed a document management and protocol system that reduced document dispatch time by 80% and brought the error rate down to near zero. |
 | **Caixa Econômica Federal** | Internal enterprise system development and maintenance leveraging PHP. |
-| [**Lutzen Customer Service**](https://lutzen.dev) | Core development of a customer service tool and ticketing platform. |
+| **Plansul Asset Management System** | Architected and developed a comprehensive asset and inventory management system from the ground up for corporate resource tracking. |
 
 ---
 
